@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_clima"
+        android:icon="@android:drawable/ic_dialog_info"
+        android:title="@string/nav_clima" />
+
+    <item
+        android:id="@+id/navigation_conocimiento"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="@string/nav_conocimiento" />
+
+    <item
+        android:id="@+id/navigation_cultivos"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="@string/nav_cultivos" />
+
+    <item
+        android:id="@+id/navigation_diagnostico"
+        android:icon="@android:drawable/ic_menu_help"
+        android:title="@string/nav_diagnostico" />
+</menu>

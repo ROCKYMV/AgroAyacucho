@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AgroAyacucho</string>
+
+    <!-- Navegación -->
+    <string name="nav_clima">Clima</string>
+    <string name="nav_conocimiento">Conocimiento</string>
+    <string name="nav_cultivos">Mis Cultivos</string>
+    <string name="nav_diagnostico">Diagnóstico</string>
+
+    <!-- Cultivos disponibles -->
+    <string-array name="cultivos_array">
+        <item>Todos</item>
+        <item>Papa</item>
+        <item>Maíz</item>
+        <item>Quinua</item>
+        <item>Habas</item>
+        <item>Tuna</item>
+    </string-array>
+</resources>

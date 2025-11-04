@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_clima">
+
+    <fragment
+        android:id="@+id/navigation_clima"
+        android:name="com.example.agroayacucho.ui.clima.ClimaFragment"
+        android:label="Clima" />
+
+    <fragment
+        android:id="@+id/navigation_conocimiento"
+        android:name="com.example.agroayacucho.ui.conocimiento.ConocimientoFragment"
+        android:label="Conocimiento" />
+
+    <fragment
+        android:id="@+id/navigation_cultivos"
+        android:name="com.example.agroayacucho.ui.cultivos.CultivosFragment"
+        android:label="Mis Cultivos" />
+
+    <fragment
+        android:id="@+id/navigation_diagnostico"
+        android:name="com.example.agroayacucho.ui.diagnostico.DiagnosticoFragment"
+        android:label="Diagnóstico" />
+</navigation>

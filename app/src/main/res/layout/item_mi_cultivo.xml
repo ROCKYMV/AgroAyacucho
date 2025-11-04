@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="6dp"
+    app:cardElevation="2dp"
+    app:cardCornerRadius="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvNombreCultivo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Papa"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvFechaSiembra"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sembrado: 15/10/2024"
+                android:textSize="13sp"
+                android:paddingTop="4dp"/>
+
+            <TextView
+                android:id="@+id/tvAreaCultivo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Área: 0.5 ha"
+                android:textSize="13sp"/>
+
+            <TextView
+                android:id="@+id/tvUbicacionCultivo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📍 Parcela A"
+                android:textSize="13sp"/>
+
+            <TextView
+                android:id="@+id/tvNotas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📝 Notas"
+                android:textSize="12sp"
+                android:paddingTop="4dp"
+                android:textStyle="italic"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnEliminar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🗑️"
+            android:minWidth="48dp"
+            style="?attr/materialButtonOutlinedStyle"/>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
